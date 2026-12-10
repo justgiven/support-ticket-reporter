@@ -11,7 +11,7 @@ When a support team starts its shift, it needs to know which tickets are still o
 - **Python**: reads the CSV file and builds the report
 - **CSV**: the input format, a ticket spreadsheet exported from a support system
 
-## Planned features
+## Features
 
 The report will answer three questions:
 
@@ -19,17 +19,17 @@ The report will answer three questions:
 - How many tickets fall into each category?
 - Which open tickets have a follow-up date earlier than today?
 
-## How it will work
+## How it's built
 
-I'll use ten fictional tickets as sample data. Each ticket will have an ID, a category, a status and a follow-up date. The tool will read the file, count and group the tickets, and print the report.
+The project is in planning, so there is no code yet. The plan:
 
-## Project status
-
-The project scope is defined. The next step is to create the sample CSV and write the first Python feature to count open tickets.
+- **Sample data:** ten fictional tickets, each with an ID, a category, a status and a follow-up date.
+- **Step 1:** create the sample CSV and write the first feature, counting open tickets.
+- **Then:** group tickets by category, and list open tickets whose follow-up date has passed.
 
 ## Future improvements
 
-To be added once the first version works.
+To be decided once the first version works.
 
 ## Getting started
 
